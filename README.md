@@ -116,9 +116,7 @@ We measure **true learning outcomes**, not vanity metrics:
 | Name | Role | Student ID / Branch |
 | :--- | :--- | :--- |
 | **Priyanshu Singh** | Team Leader | `26GCEBELVLSI001` |
-| **Pritansh Srivastava** | Core Member | `26GCEBCSAIML007` |
-| **Deewansh Yadav** | Core Member | `26GCEREN054` |
-| **Shubham Katiyar** | Core Member | `26GCEBCSAIML001` |
+
 
 ---
 
